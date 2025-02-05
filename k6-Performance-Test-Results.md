@@ -8,11 +8,11 @@
 
 ## 1. Improving Real-Time Inventory Reads
 
-#### 1) Test Result with Old Logic
+#### 1) Test Results Before Optimization
 
 <img width="800" alt="재고 조회 성능 테스트_기존 로직2" src="https://github.com/user-attachments/assets/d21d00ca-6230-4be4-b169-af6e79013444" />
 
-#### 2) Test Result with New Logic
+#### 2) Test Results After Optimization
 
 <img width="800" alt="재고조회_개선로직_02 05" src="https://github.com/user-attachments/assets/f0645272-2aef-4140-8cbc-48ed5c4c97f6" />
 
@@ -65,11 +65,11 @@ The system now handles a much higher volume of requests while maintaining stable
 
 ## 2. Performance Improvements for Flash Sale Event Listing
 
-#### 1) Test Result with Old Logic
+#### 1) Test Results Before Optimization
 
 <img width="800" alt="행사 조회 성능 테스트_개선 전" src="https://github.com/user-attachments/assets/b6e8743c-c9db-491b-b244-77771cfabf74" />
 
-#### 2) Test Result with New Logic
+#### 2) Test Results After Optimization
 
 <img width="800" alt="행사 조회 성능 테스트_개선 후" src="https://github.com/user-attachments/assets/eee2e411-c510-466e-82f9-0635a0269bc1" />
 

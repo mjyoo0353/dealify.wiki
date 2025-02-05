@@ -76,7 +76,7 @@ The system now handles a much higher volume of requests while maintaining stable
 ## Test Environment
 - Scenario:
   - Virtual Users (VUs): 5,000
-  - Test Duration: 1m3
+  - Test Duration: 1m
 
 ## Key Performance Metrics Comparison
 

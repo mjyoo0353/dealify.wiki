@@ -114,3 +114,53 @@ The system now handles a much higher volume of requests while maintaining stable
 The implementation of database optimizations has significantly improved the overall system performance. The combination of replica DB reads, batch fetching, and cursor-based pagination has effectively reduced database bottlenecks and enhanced query efficiency. The dramatic improvement in response times and throughput, along with the elimination of interrupted iterations, demonstrates the success of these optimization strategies.
 
 
+----
+
+
+## 3. Resolving Data Consistency Issues and Improving Response Performance in Order-Payment Process
+
+### Test Environment
+
+- Test Scenario: Over 1,000 concurrent users attempting to purchase a product with 10 items in stock
+- **Expected Outcome: Exactly 10 successful orders**, remaining attempts fail
+
+#### 1) Test Result with Pessimistic Lock
+
+<img width="750" alt="정합성 테스트_비관적락" src="https://github.com/user-attachments/assets/c631c06a-9401-46e8-a501-d121ddddb1c6" />
+
+#### 2) Test Result with Redisson RLock
+
+<img width="750" alt="정합성 테스트_개선로직_레디슨분산락" src="https://github.com/user-attachments/assets/13cffcbc-53ca-4a86-a8ae-ad95b0cd8486" />
+
+#### 3) Test Result with Redis Lua Script
+
+<img width="750" alt="정합성 테스트_루아스크립트" src="https://github.com/user-attachments/assets/1ffd6c53-a198-4f1b-9e7a-ee3d539d1873" />
+
+
+## Key Performance Metrics Comparison
+
+| Metric                        | Pessimistic Lock | Redisson RLock | Redis Lua Script | Improvement |
+| ----------------------------- | ---------------- | -------------- | ---------------- | ----------- |
+| Completed Orders              | 100              | 10             | 10               | 100% Data Consistency |
+| Average Response Time         | 8.08s            | 4.41s          | 2.4s             | 70.3% ↓     |
+| Throughput                    | 96.74 req/s      | 163.81 req/s   | 294.93 req/s     | 205% ↑      |
+| 95th Percentile Response Time | 9.79s            | 5.95s          | 3.33s            | 66% ↓       |
+
+<img width="900" alt="정합성 테스트 표" src="https://github.com/user-attachments/assets/bbff551a-7ffa-441f-8ff4-f2223ac82280" />
+
+## Key Improvements
+
+#### 1) Concurrent Order Processing
+
+- Eliminated overselling issues
+- Maintained perfect inventory accuracy
+
+#### 2) Performance Optimization
+
+- 70.3% reduction in average response time
+- 205% increase in throughput
+
+
+## Conclusion
+The final implementation using Redis Lua Script demonstrated superior performance and reliability in handling high-concurrency scenarios. <br>
+The system successfully maintained data consistency while processing exactly 10 orders from over 1,000 concurrent requests, with significantly improved response times and throughput. The elimination of overselling issues and reduction in response times from 8.08s to 2.4s represents a substantial improvement in both accuracy and performance.

@@ -33,7 +33,7 @@
  
 <h2></h2>
 
-<img width="750" alt="재고 조회 성능 테스트 표" src="https://github.com/user-attachments/assets/a5cb7fed-d6ab-4569-8b06-90d1a063d760" />
+<img width="750" alt="재고 조회 성능 테스트 표" src="https://github.com/user-attachments/assets/a04a213d-0921-4fdc-9f20-fdb2690021fa" />
 
 ## Key Improvements
 

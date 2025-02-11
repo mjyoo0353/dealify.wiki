@@ -10,11 +10,11 @@
 
 #### 1) Test Results Before Optimization
 
-<img width="800" alt="재고 조회 성능 테스트_기존 로직2" src="https://github.com/user-attachments/assets/d21d00ca-6230-4be4-b169-af6e79013444" />
+<img width="800" alt="재고 조회 성능 테스트_개선 전" src="https://github.com/user-attachments/assets/92d24b7d-9ce1-4f70-a409-8e1a47169594" />
 
 #### 2) Test Results After Optimization
 
-<img width="800" alt="재고조회_개선로직_02 05" src="https://github.com/user-attachments/assets/f0645272-2aef-4140-8cbc-48ed5c4c97f6" />
+<img width="800" alt="재고 조회 성능 테스트_개선 후" src="https://github.com/user-attachments/assets/05ec4728-30c4-4759-8839-cc2bc12aea54" />
 
 ## Test Environment
 
@@ -33,7 +33,7 @@
  
 <h2></h2>
 
-<img width="750" alt="재고 조회 성능 테스트 표_최종" src="https://github.com/user-attachments/assets/9fab8b2d-3d4d-4a24-93ff-f4725946d354" />
+<img width="750" alt="재고 조회 성능 테스트 표" src="https://github.com/user-attachments/assets/a5cb7fed-d6ab-4569-8b06-90d1a063d760" />
 
 ## Key Improvements
 
@@ -67,11 +67,11 @@ The system now handles a much higher volume of requests while maintaining stable
 
 #### 1) Test Results Before Optimization
 
-<img width="800" alt="행사 조회 성능 테스트_개선 전" src="https://github.com/user-attachments/assets/b6e8743c-c9db-491b-b244-77771cfabf74" />
+<img width="800" alt="행사 조회 성능 테스트_개선 전" src="https://github.com/user-attachments/assets/958fb8f3-7eac-4621-a975-983ff1ae06bd" />
 
 #### 2) Test Results After Optimization
 
-<img width="800" alt="행사 조회 성능 테스트_개선 후" src="https://github.com/user-attachments/assets/eee2e411-c510-466e-82f9-0635a0269bc1" />
+<img width="800" alt="행사 조회 성능 테스트_개선 후" src="https://github.com/user-attachments/assets/55031a9a-2524-44a0-83dc-21082dde764b" />
 
 ## Test Environment
 - Scenario:
@@ -89,7 +89,7 @@ The system now handles a much higher volume of requests while maintaining stable
 
 <h2></h2>
 
-<img width="750" alt="행사 조회 성능 테스트 표" src="https://github.com/user-attachments/assets/b514a37c-d2ca-4d28-81ff-ee77fe1b07a1" />
+<img width="750" alt="행사 조회 성능 테스트 표" src="https://github.com/user-attachments/assets/c50b00c8-cbed-492d-81f1-a3faa03bfd38" />
 
 ## Key Improvements
 
@@ -126,15 +126,15 @@ The implementation of database optimizations has significantly improved the over
 
 #### 1) Test Result with Pessimistic Lock
 
-<img width="750" alt="정합성 테스트_비관적락" src="https://github.com/user-attachments/assets/c631c06a-9401-46e8-a501-d121ddddb1c6" />
+<img width="750" alt="정합성 테스트_비관적 락" src="https://github.com/user-attachments/assets/6c2d876f-199e-4ee3-97be-7fe024d23afa" />
 
 #### 2) Test Result with Redisson RLock
 
-<img width="750" alt="정합성 테스트_개선로직_레디슨분산락" src="https://github.com/user-attachments/assets/13cffcbc-53ca-4a86-a8ae-ad95b0cd8486" />
+<img width="750" alt="정합성 테스트_레디슨 분산락" src="https://github.com/user-attachments/assets/6d0866eb-3a59-4d7e-9dac-37f3eba34d69" />
 
 #### 3) Test Result with Redis Lua Script
 
-<img width="750" alt="정합성 테스트_루아스크립트" src="https://github.com/user-attachments/assets/1ffd6c53-a198-4f1b-9e7a-ee3d539d1873" />
+<img width="750" alt="정합성 테스트_루아 스크립트" src="https://github.com/user-attachments/assets/4b10db9b-4abd-467a-b792-c41ded3f60f1" />
 
 
 ## Key Performance Metrics Comparison
@@ -146,7 +146,7 @@ The implementation of database optimizations has significantly improved the over
 | Throughput                    | 96.74 req/s      | 163.81 req/s   | 294.93 req/s     | 205% ↑      |
 | 95th Percentile Response Time | 9.79s            | 5.95s          | 3.33s            | 66% ↓       |
 
-<img width="900" alt="정합성 테스트 표" src="https://github.com/user-attachments/assets/bbff551a-7ffa-441f-8ff4-f2223ac82280" />
+<img width="900" alt="정합성 테스트 표" src="https://github.com/user-attachments/assets/4869f9b0-d6e3-4c6f-b2a2-aa3751521270" />
 
 ## Key Improvements
 
